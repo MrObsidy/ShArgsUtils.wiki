@@ -75,18 +75,20 @@ Now, if we run this test program with the arguments
 ./testprogram --invalidflag --invalidmodeargument test123
 ```
 the program will only output
-> This is the test program, hooray!
+```shell
+This is the test program, hooray!
+```
 
 and terminate. If we run the test program again, but with the arguments
 ```shell
 ./testprogram --setsomemode amode --somecoolflag
 ```
 The program will output
-> This is the test program, hooray!
-
-> --somecoolflag was set, hooray!
-
-> --setsomemode received the following mode: amode
+```shell
+This is the test program, hooray!
+--somecoolflag was set, hooray!
+--setsomemode received the following mode: amode
+```
 
 Please note that you may pass --setsomemode mode and --somecoolflag in arbitrary order, as long as mode follows --setsomemode. This gives you a fairly flexible way to organize arguments.
 

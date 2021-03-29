@@ -37,7 +37,7 @@ char* shargutils_get_value_for_key(SHARGUTILS_ARGUMENT key);
 ```
 This returns the value that follows the argument *key*. If none could be found or *key* is followed by another reserved argument, the char* returned by this function is NULL, so be sure to check for NULL, or your program might crash!
 
-A little demo program to show the functionality:
+### A little demo program to show the functionality:
 
 ```c
 #include "include/shargsutils.h"

@@ -76,14 +76,18 @@ Now, if we run this test program with the arguments
 ```
 the program will only output
 > This is the test program, hooray!
+
 and terminate. If we run the test program again, but with the arguments
 ```shell
 ./testprogram --setsomemode amode --somecoolflag
 ```
 The program will output
 > This is the test program, hooray!
+
 > --somecoolflag was set, hooray!
+
 > --setsomemode received the following mode: amode
+
 Please note that you may pass --setsomemode mode and --somecoolflag in arbitrary order, as long as mode follows --setsomemode. This gives you a fairly flexible way to organize arguments.
 
 If you have any questions about this library, please be sure to open an issue or tag me on twitter, I check github and twitter regularly. Anyways, I hope my tiny library made your day a bit better! :)
